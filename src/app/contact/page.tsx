@@ -6,7 +6,7 @@ import { site, telHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "How to reach Karislab, including requests for CASPA™ pilot access.",
+  description: "How to reach Karislab, including consulting enquiries and requests for CASPA™ pilot access.",
   alternates: { canonical: "/contact" },
 };
 
@@ -21,7 +21,23 @@ const intro = {
     heading: "Request pilot access to CASPA™",
     text: "CASPA™ is in pilot with a small number of organisations. Call us and tell us about your organisation and the strategy you want to put into action.",
   },
-};
+  "consulting-strategy": {
+    heading: "Discuss a strategy engagement",
+    text: "Tell us where your organisation stands and what the next strategic period needs to achieve, and we'll propose how to plan it together.",
+  },
+  "consulting-organisation": {
+    heading: "Discuss an organisation design engagement",
+    text: "Tell us about the structure or processes you want to change, whether that's a restructuring, a process review or a move to digital workflows.",
+  },
+  "consulting-water-utility": {
+    heading: "Discuss a water utility engagement",
+    text: "Tell us about your utility's water losses, data and network, and whether you're starting an NRW programme or planning a digital twin.",
+  },
+} satisfies Record<string, { heading: string; text: string }>;
+
+type Topic = keyof typeof intro;
+const topicFor = (value: unknown): Topic =>
+  value === "caspa-pilot" ? "pilot" : typeof value === "string" && value in intro ? (value as Topic) : "general";
 
 function Intro({ heading, text }: { heading: string; text: string }) {
   return (
@@ -37,10 +53,10 @@ function Intro({ heading, text }: { heading: string; text: string }) {
   );
 }
 
-/** Reads ?topic= so the CASPA™ pilot button opens this page with its own heading. */
+/** Reads ?topic= so the CASPA™ pilot and consulting buttons open this page with their own heading. */
 async function TopicIntro({ searchParams }: Props) {
   const { topic } = await searchParams;
-  return <Intro {...(topic === "caspa-pilot" ? intro.pilot : intro.general)} />;
+  return <Intro {...intro[topicFor(topic)]} />;
 }
 
 export default function ContactPage({ searchParams }: Props) {

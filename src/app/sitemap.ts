@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
 const pages = [
   "/",
   "/solutions",
+  "/consulting",
   "/about",
   "/insights",
   "/contact",
