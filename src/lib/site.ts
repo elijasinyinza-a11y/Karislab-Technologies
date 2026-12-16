@@ -22,5 +22,14 @@ export const site = {
   tagline: "Intelligent platforms and digital infrastructure",
 };
 
+/**
+ * Product websites that live outside this site. Each product card on the Solutions page
+ * links to its own website from here, so a change of address (for example when a product
+ * moves to its own domain) is made once.
+ */
+export const productSites = {
+  ocam: "https://ocam-2.vercel.app",
+} as const;
+
 /** Turns a display phone number into a tel: link value. */
 export const telHref = (phone: string) => `tel:${phone.replace(/[^\d+]/g, "")}`;

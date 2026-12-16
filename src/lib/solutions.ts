@@ -1,5 +1,6 @@
 import { BrainCircuit, Droplets, type LucideIcon } from "lucide-react";
 import { contactHref } from "@/lib/navigation";
+import { productSites } from "@/lib/site";
 
 /**
  * Status badge on a card. Leave `status` undefined to show no badge at all
@@ -12,7 +13,12 @@ export const statusLabel: Record<PlatformStatus, string> = {
   "in-development": "In development",
 };
 
-export type Action = { label: string; href: string };
+export type Action = {
+  label: string;
+  href: string;
+  /** True when the link leaves this site (a product's own website). The card then marks it as external. */
+  external?: boolean;
+};
 
 /** One workspace inside CASPA™. Workspaces are never marketed as products. */
 export type Workspace = { name: string; text: string };
@@ -78,7 +84,7 @@ export const solutionGroups: SolutionGroup[] = [
             tagline: "Organisational Culture Assessment Model",
             description:
               "A structured assessment of workplace culture that shows where an organisation stands and what to strengthen next.",
-            action: talkToUs,
+            action: { label: "Visit the OCAM website", href: productSites.ocam, external: true },
           },
           {
             id: "gold",
