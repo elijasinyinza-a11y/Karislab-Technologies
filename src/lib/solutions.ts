@@ -120,7 +120,7 @@ export const solutionGroups: SolutionGroup[] = [
                 text: "Cascade goals to departmental KPIs and named owners, with the 6P integrity check applied at every layer.",
               },
               {
-                name: "Plan",
+                name: "Budget",
                 text: "Build the budget together, with every budget line attached to the goal it serves.",
               },
               {
@@ -129,7 +129,7 @@ export const solutionGroups: SolutionGroup[] = [
               },
             ],
             status: "pilot",
-            action: { label: "Request pilot access", href: pilotHref },
+            action: { label: "Visit the CASPA website", href: productSites.caspa, external: true },
           },
         ],
       },

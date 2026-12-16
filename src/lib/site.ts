@@ -29,6 +29,7 @@ export const site = {
  */
 export const productSites = {
   ocam: "https://ocam-2.vercel.app",
+  caspa: "https://caspa-system.vercel.app",
 } as const;
 
 /** Turns a display phone number into a tel: link value. */
