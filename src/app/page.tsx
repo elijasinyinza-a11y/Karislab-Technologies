@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
-import ClosingStatement from "@/components/home/ClosingStatement";
+import CtaBand from "@/components/CtaBand";
+import AtAGlance from "@/components/home/AtAGlance";
+import BusinessAreas from "@/components/home/BusinessAreas";
 import Hero from "@/components/home/Hero";
+import { FounderStrip, HomePrinciples, LatestInsights } from "@/components/home/HomeSections";
+import { contactHref } from "@/lib/navigation";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -26,7 +30,18 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
       />
       <Hero />
-      <ClosingStatement />
+      <AtAGlance />
+      <BusinessAreas />
+      <HomePrinciples />
+      <LatestInsights />
+      <FounderStrip />
+      <CtaBand
+        id="home-cta"
+        title="Let's work together"
+        text="Tell us about the challenge you're working on, or explore what we're building."
+        primary={{ label: "Contact us", href: contactHref }}
+        secondary={{ label: "Explore our solutions", href: "/solutions" }}
+      />
     </>
   );
 }

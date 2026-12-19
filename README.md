@@ -29,7 +29,7 @@ public/brand/             Logo (karislab-logo.svg) and K symbol (karislab-mark.s
 src/app/
   globals.css             Design tokens (colours, breakpoints, radii) and base styles
   layout.tsx              Root layout: Inter font, metadata, site header
-  page.tsx                Homepage: hero + closing statement
+  page.tsx                Homepage: hero, at a glance, business areas, principles, insights, founder, contact band
   icon.svg, apple-icon.png  Browser and home-screen icons
   opengraph-image.png     Link preview image (also twitter-image.png)
   robots.ts, sitemap.ts   Search engine files (add pages to the sitemap as they go live)
@@ -40,15 +40,15 @@ src/app/
   contact/                Interim page (noindex until built)
 src/components/
   Logo.tsx                Logo linking to the homepage
-  TopBar.tsx              Navy information bar
-  SiteHeader.tsx          Top bar + navigation bar
+  SiteHeader.tsx          Sticky navigation bar
   SiteNav.tsx             Desktop navigation and mobile menu
   PagePlaceholder.tsx     Shared layout for interim pages
   CtaBand.tsx             Navy call-to-action band for inner pages
-  home/Hero.tsx           Hero: eyebrow, headline, paragraph, buttons
-  home/SolutionCards.tsx  The two featured solution cards
+  home/Hero.tsx           Navy banner: eyebrow, headline, paragraph, buttons (one fixed banner, no slider)
+  home/AtAGlance.tsx      Intro and diagram of Karislab's three areas
+  home/BusinessAreas.tsx  Business areas as tabs (stacked on phones)
+  home/HomeSections.tsx   Principles, latest insights and founder sections
   home/HeroDecoration.tsx Low-contrast background lines
-  home/ClosingStatement.tsx  Closing brand statement
 src/lib/navigation.ts     Navigation links (edit here to add or reorder pages)
 src/content/insights.ts   Insights articles (text, headings, lists, quotes, figures)
 src/content/books.ts      Source books for the articles
