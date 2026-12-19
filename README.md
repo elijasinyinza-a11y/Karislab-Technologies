@@ -44,7 +44,7 @@ src/components/
   SiteNav.tsx             Desktop navigation and mobile menu
   PagePlaceholder.tsx     Shared layout for interim pages
   CtaBand.tsx             Navy call-to-action band for inner pages
-  home/Hero.tsx           Navy banner: eyebrow, headline, paragraph, buttons (one fixed banner, no slider)
+  home/Hero.tsx           Banner image slider (pause, previous/next, slide buttons; stops on hover/focus)
   home/AtAGlance.tsx      Intro and diagram of Karislab's three areas
   home/BusinessAreas.tsx  Business areas as tabs (stacked on phones)
   home/HomeSections.tsx   Principles, latest insights and founder sections
@@ -55,6 +55,7 @@ src/content/books.ts      Source books for the articles
 src/components/insights/  Article renderer, diagrams and book covers
 src/lib/about.ts          About page content: story, mission, principles, founder
 src/lib/solutions.ts      Solutions page content: platforms, taglines, capabilities, status, links
+src/lib/heroSlides.ts     Banner slides: wording, links and free Unsplash photos
 src/lib/site.ts           Site name, URL, description, email and phone (empty = hidden)
 ```
 
