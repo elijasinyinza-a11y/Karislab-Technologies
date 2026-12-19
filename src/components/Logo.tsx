@@ -10,15 +10,15 @@ type LogoProps = {
   imageClassName?: string;
 };
 
-// karislab-logo.svg viewBox is 1537 × 482.
-const ASPECT = 482 / 1537;
+// karislab-technologies-logo.png is 1200 × 250 (transparent background).
+const ASPECT = 250 / 1200;
 
-export default function Logo({ width = 170, className, imageClassName }: LogoProps) {
+export default function Logo({ width = 230, className, imageClassName }: LogoProps) {
   return (
-    <Link href="/" aria-label="Karislab home" className={className}>
+    <Link href="/" aria-label="Karislab Technologies home" className={className}>
       <Image
-        src="/brand/karislab-logo.svg"
-        alt="Karislab"
+        src="/brand/karislab-technologies-logo.png"
+        alt="Karislab Technologies"
         width={width}
         height={Math.round(width * ASPECT)}
         className={imageClassName}

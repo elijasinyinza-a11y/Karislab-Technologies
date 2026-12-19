@@ -7,7 +7,7 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-40">
       <div className="relative border-b border-line-nav bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/90">
         <div className="page-container flex h-16 items-center justify-between md:h-20">
-          <Logo imageClassName="h-auto w-[140px] md:w-[160px] xl:w-[170px]" />
+          <Logo imageClassName="h-auto w-[180px] md:w-[210px] xl:w-[230px]" />
           <SiteNav />
         </div>
       </div>

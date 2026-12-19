@@ -23,7 +23,7 @@ export default async function SiteFooter() {
     <footer className="border-t border-line bg-white">
       <div className="page-container grid gap-10 py-12 md:grid-cols-2 md:py-14 xl:grid-cols-[minmax(0,5fr)_minmax(0,3fr)_minmax(0,4fr)_minmax(0,4fr)] xl:gap-12">
         <div>
-          <Logo imageClassName="h-auto w-[140px]" />
+          <Logo imageClassName="h-auto w-[190px]" />
           <p className="mt-4 max-w-[300px] text-[15px] leading-[1.6]">{site.tagline}</p>
         </div>
 

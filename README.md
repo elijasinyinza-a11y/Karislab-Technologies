@@ -25,7 +25,7 @@ Open http://localhost:3000.
 ## Project structure
 
 ```
-public/brand/             Logo (karislab-logo.svg) and K symbol (karislab-mark.svg)
+public/brand/             Logo (karislab-technologies-logo.png, used in header and footer), older logo (karislab-logo.svg) and K symbol (karislab-mark.svg)
 src/app/
   globals.css             Design tokens (colours, breakpoints, radii) and base styles
   layout.tsx              Root layout: Inter font, metadata, site header
