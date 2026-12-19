@@ -11,7 +11,6 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: "#ffffff",
     theme_color: "#07345b",
     icons: [
-      { src: "/icon.svg", type: "image/svg+xml", sizes: "any" },
       { src: "/brand/karislab-mark-512.png", type: "image/png", sizes: "512x512" },
     ],
   };

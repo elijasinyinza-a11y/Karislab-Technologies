@@ -25,12 +25,12 @@ Open http://localhost:3000.
 ## Project structure
 
 ```
-public/brand/             Logo (karislab-technologies-logo.png, used in header and footer), older logo (karislab-logo.svg) and K symbol (karislab-mark.svg)
+public/brand/             Logo (karislab-technologies-logo.png, used in header and footer), new K symbol (karislab-mark-512.png); older logo and K (karislab-logo.svg, karislab-mark.svg) are no longer used
 src/app/
   globals.css             Design tokens (colours, breakpoints, radii) and base styles
   layout.tsx              Root layout: Inter font, metadata, site header
   page.tsx                Homepage: hero, at a glance, business areas, principles, insights, founder, contact band
-  icon.svg, apple-icon.png  Browser and home-screen icons
+  icon.png, apple-icon.png  Browser and home-screen icons (new K symbol)
   opengraph-image.png     Link preview image (also twitter-image.png)
   robots.ts, sitemap.ts   Search engine files (add pages to the sitemap as they go live)
   manifest.ts             Web app manifest

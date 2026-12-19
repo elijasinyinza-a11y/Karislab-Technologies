@@ -72,7 +72,7 @@ export default function AtAGlance() {
         <figure className="mt-12 md:mt-16">
           <figcaption className="sr-only">How Karislab is organised</figcaption>
           <div className="mx-auto flex w-fit items-center gap-3 rounded-full border border-line bg-ice py-2.5 pr-6 pl-3">
-            <Image src="/brand/karislab-mark.svg" alt="" width={36} height={36} className="h-9 w-9" />
+            <Image src="/brand/karislab-mark-512.png" alt="" width={36} height={36} className="h-9 w-9" />
             <span className="text-lg font-bold text-navy">Karislab</span>
           </div>
 
