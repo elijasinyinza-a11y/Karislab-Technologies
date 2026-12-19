@@ -126,7 +126,7 @@ export default async function ArticlePage({ params }: Props) {
       <CtaBand
         id="article-cta"
         title="Put these principles to work"
-        text="OCAM™ and GOLD™ bring these ideas on culture and leadership into practical tools for your organisation."
+        text="OCAM™, with GOLD 360® built in, brings these ideas on culture and leadership into practical tools for your organisation."
         primary={{ label: "Explore our solutions", href: "/solutions#instruments" }}
         secondary={{ label: "Talk to us", href: "/contact" }}
       />

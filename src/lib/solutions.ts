@@ -4,7 +4,7 @@ import { productSites } from "@/lib/site";
 
 /**
  * Status badge on a card. Leave `status` undefined to show no badge at all
- * (OCAM™ and GOLD™ deliberately carry none).
+ * (OCAM™ deliberately carries none). GOLD 360® is part of OCAM™, not a separate product.
  */
 export type PlatformStatus = "pilot" | "in-development";
 
@@ -61,8 +61,6 @@ export type SolutionGroup = {
 /** Where the CASPA™ pilot button leads. The Contact page reads the topic. */
 export const pilotHref = `${contactHref}?topic=caspa-pilot`;
 
-const talkToUs: Action = { label: "Talk to us", href: contactHref };
-
 export const solutionGroups: SolutionGroup[] = [
   {
     id: "intelligent-platforms",
@@ -83,17 +81,8 @@ export const solutionGroups: SolutionGroup[] = [
             mark: "™",
             tagline: "Organisational Culture Assessment Model",
             description:
-              "A structured assessment of workplace culture that shows where an organisation stands and what to strengthen next.",
+              "A structured assessment of workplace culture that shows where an organisation stands and what to strengthen next. It includes GOLD 360®, which shows how staff experience each leader and where that leader grows next.",
             action: { label: "Visit the OCAM website", href: productSites.ocam, external: true },
-          },
-          {
-            id: "gold",
-            name: "GOLD",
-            mark: "™",
-            tagline: "Growth Oriented Leadership Development",
-            description:
-              "A leadership development framework for assessing leaders and growing them deliberately.",
-            action: talkToUs,
           },
         ],
       },

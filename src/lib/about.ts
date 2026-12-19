@@ -30,7 +30,7 @@ export const principles: Principle[] = [
   },
   {
     title: "Built step by step",
-    text: "We release in stages, starting with OCAM™ and GOLD™, and grow the ecosystem as each part proves itself.",
+    text: "We release in stages, starting with OCAM™, and grow the ecosystem as each part proves itself.",
     Icon: Layers,
   },
 ];
