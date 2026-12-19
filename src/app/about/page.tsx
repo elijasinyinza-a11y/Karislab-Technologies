@@ -8,31 +8,33 @@ import { contactHref } from "@/lib/navigation";
 export const metadata: Metadata = {
   title: "Who we are",
   description:
-    "Karislab is a technology and intelligence company helping organisations lead better and making real-world systems work as they should.",
+    "Karislab Technologies is a technology and intelligence company helping organisations lead better and making real-world systems work as they should.",
   alternates: { canonical: "/about" },
 };
 
 const eyebrow =
   "flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-action md:text-[13px]";
+const eyebrowOnNavy =
+  "flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-sky md:text-[13px]";
 
 export default function AboutPage() {
   return (
     <>
-      <section aria-labelledby="about-heading" className="relative isolate overflow-hidden bg-ice">
-        <HeroDecoration />
+      <section aria-labelledby="about-heading" className="relative isolate overflow-hidden bg-navy text-white">
+        <HeroDecoration tone="dark" />
         <div className="page-container py-14 md:py-20">
-          <p className={eyebrow}>
-            <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+          <p className={eyebrowOnNavy}>
+            <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
             Who we are
           </p>
           <h1
             id="about-heading"
-            className="mt-5 max-w-[760px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:mt-6 md:text-5xl md:leading-[1.08]"
+            className="text-white mt-5 max-w-[760px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:mt-6 md:text-5xl md:leading-[1.08]"
           >
             Practical intelligence for organisations and the systems they run.
           </h1>
-          <p className="mt-5 max-w-[620px] text-base leading-[1.6] md:mt-6 md:text-lg">
-            Karislab is a technology and intelligence company. We bring together technology, data
+          <p className="mt-5 max-w-[620px] text-base leading-[1.6] text-white/85 md:mt-6 md:text-lg">
+            Karislab Technologies is a technology and intelligence company. We bring together technology, data
             and human insight to solve meaningful problems and create lasting value.
           </p>
         </div>
@@ -44,7 +46,7 @@ export default function AboutPage() {
             <h2 id="story-heading" className="text-2xl font-bold tracking-[-0.02em] md:text-[32px]">
               Our story
             </h2>
-            <span aria-hidden="true" className="mt-5 block h-[3px] w-12 rounded-full bg-teal" />
+            <span aria-hidden="true" className="mt-5 block h-[3px] w-12 rounded-full bg-cyan" />
           </div>
           <div className="space-y-5 text-base leading-[1.7] md:text-[17px]">
             {story.map((paragraph) => (
@@ -101,7 +103,7 @@ export default function AboutPage() {
 
           <div>
             <p className={eyebrow}>
-              <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+              <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
               Our {founder.role.toLowerCase()}
             </p>
             <h2 id="founder-heading" className="mt-4 text-2xl font-bold tracking-[-0.02em] md:text-[32px]">

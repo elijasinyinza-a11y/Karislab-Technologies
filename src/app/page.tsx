@@ -15,6 +15,7 @@ const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: site.name,
+  alternateName: site.shortName,
   url: site.url,
   logo: `${site.url}/brand/karislab-mark-512.png`,
   description: site.description,

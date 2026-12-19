@@ -93,7 +93,7 @@ export default function BusinessAreas() {
     <section aria-labelledby="areas-heading" className="bg-ice">
       <div className="page-container py-16 md:py-24">
         <p className={eyebrow}>
-          <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+          <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
           What we do
         </p>
         <h2
@@ -195,12 +195,12 @@ function AreaPanel({ area, headingLevel = "h3" }: { area: Area; headingLevel?: "
               {item.status && (
                 <span
                   className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold text-navy ${
-                    item.status === "pilot" ? "bg-teal/15" : "bg-sky"
+                    item.status === "pilot" ? "bg-cyan/15" : "bg-sky"
                   }`}
                 >
                   <span
                     aria-hidden="true"
-                    className={`h-2 w-2 rounded-full ${item.status === "pilot" ? "bg-teal" : "bg-action-accent"}`}
+                    className={`h-2 w-2 rounded-full ${item.status === "pilot" ? "bg-cyan" : "bg-action-accent"}`}
                   />
                   {statusLabel[item.status]}
                 </span>

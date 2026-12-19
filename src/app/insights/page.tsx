@@ -13,20 +13,20 @@ export const metadata: Metadata = {
 export default function InsightsPage() {
   return (
     <>
-      <section aria-labelledby="insights-heading" className="relative isolate overflow-hidden bg-ice">
-        <HeroDecoration />
+      <section aria-labelledby="insights-heading" className="relative isolate overflow-hidden bg-navy text-white">
+        <HeroDecoration tone="dark" />
         <div className="page-container py-14 md:py-20">
-          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-action md:text-[13px]">
-            <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-sky md:text-[13px]">
+            <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
             Insights
           </p>
           <h1
             id="insights-heading"
-            className="mt-5 max-w-[720px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:mt-6 md:text-5xl md:leading-[1.08]"
+            className="text-white mt-5 max-w-[720px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:mt-6 md:text-5xl md:leading-[1.08]"
           >
             Ideas on time, leadership and culture.
           </h1>
-          <p className="mt-5 max-w-[620px] text-base leading-[1.6] md:mt-6 md:text-lg">
+          <p className="mt-5 max-w-[620px] text-base leading-[1.6] text-white/85 md:mt-6 md:text-lg">
             Articles adapted from the books of our founder, Elijah Sinyinza, exploring the principles
             behind Karislab&apos;s work.
           </p>

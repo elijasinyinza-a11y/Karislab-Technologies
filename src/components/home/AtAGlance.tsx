@@ -46,7 +46,7 @@ export default function AtAGlance() {
         <div className="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
           <div>
             <p className={eyebrow}>
-              <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+              <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
               Karislab at a glance
             </p>
             <h2
@@ -73,7 +73,7 @@ export default function AtAGlance() {
           <figcaption className="sr-only">How Karislab is organised</figcaption>
           <div className="mx-auto flex w-fit items-center gap-3 rounded-full border border-line bg-ice py-2.5 pr-6 pl-3">
             <Image src="/brand/karislab-mark-512.png" alt="" width={36} height={36} className="h-9 w-9" />
-            <span className="text-lg font-bold text-navy">Karislab</span>
+            <span className="text-lg font-bold text-navy">Karislab Technologies</span>
           </div>
 
           <div aria-hidden="true" className="mx-auto h-8 w-px bg-line md:h-10" />

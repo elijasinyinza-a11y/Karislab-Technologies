@@ -91,7 +91,7 @@ export default function Hero() {
 
               <div className="page-container pt-20 pb-32 md:pt-28 md:pb-36 xl:pt-32 xl:pb-40">
                 <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-sky md:text-[13px]">
-                  <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+                  <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
                   {slide.eyebrow}
                 </p>
                 <Heading className="mt-5 max-w-[720px] text-[38px] font-bold leading-[1.1] tracking-[-0.06rem] text-balance text-white md:mt-6 md:text-[54px] md:leading-[1.06] xl:text-[62px] xl:tracking-headline">

@@ -30,7 +30,7 @@ export default function BookCover({
       aria-label={`Cover of ${book.title}`}
       className={`flex aspect-[2/3] shrink-0 flex-col items-center justify-center rounded-md bg-navy p-2 text-center shadow-[0_8px_20px_-10px_rgba(7,52,91,0.45)] ${className}`}
     >
-      <span aria-hidden="true" className={`h-[2px] rounded-full bg-teal ${compact ? "mb-1 w-3" : "mb-2 w-6"}`} />
+      <span aria-hidden="true" className={`h-[2px] rounded-full bg-cyan ${compact ? "mb-1 w-3" : "mb-2 w-6"}`} />
       <span
         aria-hidden="true"
         className={`font-bold uppercase leading-tight text-white ${compact ? "text-[10px] tracking-[0.06em]" : "text-[10px] tracking-[0.04em]"}`}

@@ -14,7 +14,7 @@ const textLink =
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return (
     <p className={eyebrow}>
-      <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+      <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
       {children}
     </p>
   );

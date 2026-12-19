@@ -9,27 +9,27 @@ import { solutionGroups } from "@/lib/solutions";
 export const metadata: Metadata = {
   title: "Solutions",
   description:
-    "Karislab instruments for culture and leadership, CASPA™ for strategy execution, and digital infrastructure for water utilities.",
+    "OCAM™ for culture and leadership, CASPA™ for strategy execution, and digital infrastructure for water utilities.",
   alternates: { canonical: "/solutions" },
 };
 
 export default function SolutionsPage() {
   return (
     <>
-      <section aria-labelledby="solutions-heading" className="relative isolate overflow-hidden bg-ice">
-        <HeroDecoration />
+      <section aria-labelledby="solutions-heading" className="relative isolate overflow-hidden bg-navy text-white">
+        <HeroDecoration tone="dark" />
         <div className="page-container py-14 md:py-20">
-          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-action md:text-[13px]">
-            <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-teal" />
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-sky md:text-[13px]">
+            <span aria-hidden="true" className="h-[3px] w-8 rounded-full bg-cyan" />
             Our solutions
           </p>
           <h1
             id="solutions-heading"
-            className="mt-5 max-w-[720px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:mt-6 md:text-5xl md:leading-[1.08]"
+            className="text-white mt-5 max-w-[720px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:mt-6 md:text-5xl md:leading-[1.08]"
           >
             One ecosystem, built platform by platform.
           </h1>
-          <p className="mt-5 max-w-[620px] text-base leading-[1.6] md:mt-6 md:text-lg">
+          <p className="mt-5 max-w-[620px] text-base leading-[1.6] text-white/85 md:mt-6 md:text-lg">
             Karislab works in two areas: intelligent platforms that strengthen how organisations
             lead, align and perform, and digital infrastructure that makes real-world systems work
             better.
@@ -41,7 +41,7 @@ export default function SolutionsPage() {
                 <li key={id}>
                   <a
                     href={`#${id}`}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-button border border-outline bg-white/70 px-5 py-3 text-[15px] font-semibold text-navy transition-colors hover:bg-white sm:w-auto"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-button border border-white/40 bg-white/10 px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-white/20 focus-visible:outline-white sm:w-auto"
                   >
                     {title}
                     <ArrowDown size={16} strokeWidth={2.25} aria-hidden="true" />

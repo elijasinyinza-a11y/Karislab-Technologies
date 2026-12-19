@@ -1,6 +1,6 @@
-# Karislab website
+# Karislab Technologies website
 
-Corporate website for **Karislab**: technology, intelligence and practical impact.
+Corporate website for **Karislab Technologies**: technology, intelligence and practical impact.
 
 Built with Next.js (App Router), TypeScript and Tailwind CSS 4. Hosted on GitHub and deployed on Vercel; every push to `main` redeploys automatically.
 
@@ -65,15 +65,12 @@ Defined in `src/app/globals.css` and available as Tailwind utilities (`bg-navy`,
 
 | Token           | Hex       | Use |
 | --------------- | --------- | --- |
-| `navy`          | `#07345B` | Logo text, headlines, primary text |
-| `action`        | `#0679A4` | Anything carrying text: buttons, links, eyebrow, active nav (AA-compliant) |
-| `action-hover`  | `#05628A` | Hover state for `action` |
-| `action-accent` | `#078DBF` | Brand blue for non-text graphics only: icon tiles, decorative lines |
-| `teal`          | `#00B89C` | Decorative accents only, never text |
-| `ice`           | `#EFF8FD` | Hero and light section backgrounds |
-| `sky`           | `#DCEEF9` | Feature cards and secondary surfaces |
-| `body`          | `#40566B` | Supporting text |
-| `line`          | `#D5E4ED` | Dividers and card outlines |
+| `navy`          | `#051635` | Logo navy: logo text, headlines, primary text, page headers |
+| `action`        | `#002EA6` | Anything carrying text: buttons, links, eyebrow, active nav (AA-compliant) |
+| `action-hover`  | `#00237D` | Hover state for `action` |
+| `action-accent` | `#006FD1` | Mid logo blue for non-text graphics: icon tiles, decorative lines |
+| `cyan`          | `#00C8E8` | Logo cyan, decorative accents only, never text |
+| `body`          | `#4E5463` | Supporting text (the logo's grey) |
 
 Breakpoints: mobile below 768px, tablet 768–1199px, desktop 1200px and above.
 

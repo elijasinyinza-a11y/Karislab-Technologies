@@ -10,9 +10,11 @@
 const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const site = {
-  name: "Karislab",
+  name: "Karislab Technologies",
+  /** Short name for tight spaces (home-screen icon label). */
+  shortName: "Karislab",
   url: productionHost ? `https://${productionHost}` : "http://localhost:3000",
-  title: "Karislab | Building intelligent solutions for a changing world",
+  title: "Karislab Technologies | Building intelligent solutions for a changing world",
   description:
     "We bring together technology, data and human insight to solve meaningful problems and create lasting value.",
   email: "", // the real company inbox: add once the address is confirmed and receiving mail

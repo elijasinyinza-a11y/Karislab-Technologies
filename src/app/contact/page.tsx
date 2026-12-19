@@ -44,11 +44,11 @@ function Intro({ heading, text }: { heading: string; text: string }) {
     <div>
       <h1
         id="contact-heading"
-        className="max-w-[640px] text-[36px] font-bold leading-[1.12] tracking-[-0.06rem] text-balance md:text-5xl md:leading-[1.08]"
+        className="max-w-[640px] text-[36px] font-bold text-white leading-[1.12] tracking-[-0.06rem] text-balance md:text-5xl md:leading-[1.08]"
       >
         {heading}
       </h1>
-      <p className="mt-5 max-w-[560px] text-base leading-[1.6] md:mt-6 md:text-lg">{text}</p>
+      <p className="mt-5 max-w-[560px] text-base leading-[1.6] text-white/85 md:mt-6 md:text-lg">{text}</p>
     </div>
   );
 }
@@ -61,14 +61,14 @@ async function TopicIntro({ searchParams }: Props) {
 
 export default function ContactPage({ searchParams }: Props) {
   return (
-    <section aria-labelledby="contact-heading" className="relative isolate overflow-hidden bg-ice">
-      <HeroDecoration />
+    <section aria-labelledby="contact-heading" className="relative isolate overflow-hidden bg-navy text-white">
+      <HeroDecoration tone="dark" />
       <div className="page-container grid gap-10 py-14 md:py-20 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
         <Suspense fallback={<Intro {...intro.general} />}>
           <TopicIntro searchParams={searchParams} />
         </Suspense>
 
-        <dl className="self-start rounded-panel border border-white/70 bg-white p-6 md:p-8">
+        <dl className="self-start rounded-panel border border-white/70 bg-white p-6 text-body md:p-8">
           {site.phone && (
             <div className="flex gap-4">
               <Phone size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-action-accent" />

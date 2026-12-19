@@ -38,7 +38,7 @@ export type Platform = {
   action?: Action;
 };
 
-/** A product family shown as its own column, e.g. Instruments beside CASPA™. */
+/** A product family shown as its own column, e.g. Culture and leadership beside CASPA™. */
 export type Family = {
   id: string;
   title: string;
@@ -70,10 +70,10 @@ export const solutionGroups: SolutionGroup[] = [
     tileClass: "bg-navy",
     families: [
       {
-        id: "instruments",
-        title: "Instruments",
+        id: "culture-leadership",
+        title: "Culture and leadership",
         summary:
-          "Culture and leadership assessment for HR and organisational development practitioners, through certification and assessment credits.",
+          "Assessment for HR and organisational development practitioners, through certification and assessment credits.",
         platforms: [
           {
             id: "ocam",

@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 /*
- * Karislab design tokens (master prompt §2, §9, §10).
+ * Karislab Technologies design tokens, matched to the logo (Dec 2026): navy #051635,
+ * blue gradient #002ea6 → #006fd1 → #00c8e8, grey #4e5463.
  * Each token becomes a Tailwind utility, e.g. bg-navy, text-action, border-line, rounded-button.
  */
 @theme {
@@ -9,22 +10,21 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* Brand colours */
-  --color-navy: #07345b;         /* logo text, headlines, primary text, key icons */
+  --color-navy: #051635;         /* logo navy: logo text, headlines, primary text, key icons */
   /*
-   * Action blue is split for accessibility (WCAG AA):
-   * - action:        anything carrying text (buttons, links, eyebrow, active nav). 4.9:1 on white.
-   * - action-hover:  hover/pressed state for action. 6.7:1 on white.
-   * - action-accent: the exact brand blue #078DBF, for non-text graphics only
-   *                  (icon tiles, decorative lines, background strokes). 3.8:1 on white.
-   * Teal is decorative only (2.5:1 on white): never use it for text.
+   * Blues from the logo gradient, checked for WCAG AA on white:
+   * - action:        anything carrying text (buttons, links, eyebrow, active nav). 10.8:1 on white.
+   * - action-hover:  hover/pressed state for action. 13.7:1 on white.
+   * - action-accent: mid blue for non-text graphics (icon tiles, lines, strokes). 5.0:1 on white.
+   * Cyan is decorative only (2.0:1 on white): never use it for text or behind white text.
    */
-  --color-action: #0679a4;
-  --color-action-hover: #05628a;
-  --color-action-accent: #078dbf;
-  --color-teal: #00b89c;         /* highlights and decorative accents, used sparingly */
+  --color-action: #002ea6;
+  --color-action-hover: #00237d;
+  --color-action-accent: #006fd1;
+  --color-cyan: #00c8e8;         /* logo cyan: highlights and decorative accents only, never text */
   --color-ice: #eff8fd;          /* hero and light section backgrounds */
   --color-sky: #dceef9;          /* feature cards and secondary surfaces */
-  --color-body: #40566b;         /* supporting text and descriptions */
+  --color-body: #4e5463;         /* supporting text and descriptions */
   --color-line: #d5e4ed;         /* dividers, subtle borders, card outlines */
   --color-line-nav: #e3edf5;     /* navigation bar bottom border */
   --color-outline: #b8cbd9;      /* secondary button border */

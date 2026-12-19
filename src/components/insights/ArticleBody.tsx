@@ -28,7 +28,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
             );
           case "quote":
             return (
-              <blockquote key={i} className="mt-8 border-l-[3px] border-teal pl-5 text-xl font-semibold leading-[1.5] text-navy md:text-[22px]">
+              <blockquote key={i} className="mt-8 border-l-[3px] border-cyan pl-5 text-xl font-semibold leading-[1.5] text-navy md:text-[22px]">
                 <p>{block.text}</p>
               </blockquote>
             );

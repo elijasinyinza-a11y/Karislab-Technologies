@@ -23,12 +23,12 @@ export default function PlatformCard({ platform, level = "h3" }: Props) {
         {status && (
           <span
             className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold text-navy ${
-              pilot ? "bg-teal/15" : "bg-sky"
+              pilot ? "bg-cyan/15" : "bg-sky"
             }`}
           >
             <span
               aria-hidden="true"
-              className={`h-2 w-2 rounded-full ${pilot ? "bg-teal" : "bg-action-accent"}`}
+              className={`h-2 w-2 rounded-full ${pilot ? "bg-cyan" : "bg-action-accent"}`}
             />
             {statusLabel[status]}
           </span>
@@ -90,7 +90,7 @@ function ActionLink({ action, className }: { action: NonNullable<Platform["actio
       <a href={action.href} className={className}>
         {action.label}
         <ExternalLink size={16} strokeWidth={2.25} aria-hidden="true" />
-        <span className="sr-only"> (leaves the Karislab website)</span>
+        <span className="sr-only"> (leaves the Karislab Technologies website)</span>
       </a>
     );
   }
